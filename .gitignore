@@ -3,3 +3,4 @@
 *.xcf
 *.pbm
 *.svg
+!testdata/sample.svg
